@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Biplop Bijukchhe</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%231f6f78%22/%3E%3Ccircle%20cx%3D%2246%22%20cy%3D%2218%22%20r%3D%228%22%20fill%3D%22%23e8a317%22/%3E%3Cpath%20d%3D%22M4%2052%20L24%2024%20L34%2038%20L43%2029%20L60%2052%20Z%22%20fill%3D%22%23fff%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #eef3f4;
+  --surface: #ffffff;
+  --ink: #14262b;
+  --muted: #4d6469;
+  --lake: #1f6f78;
+  --ridge: #c9dadd;
+  --marigold: #e8a317;
+  --line: #cfdcde;
+  color-scheme: light;
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1c20;
+    --surface: #16282d;
+    --ink: #e9f1f2;
+    --muted: #a3b8bc;
+    --lake: #5fb8c2;
+    --ridge: #1d343a;
+    --marigold: #f0b43a;
+    --line: #28434a;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f1c20; --surface: #16282d; --ink: #e9f1f2; --muted: #a3b8bc;
+  --lake: #5fb8c2; --ridge: #1d343a; --marigold: #f0b43a; --line: #28434a;
+  color-scheme: dark;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-padding-top: env(safe-area-inset-top, 0px); }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+  font-size: 1.125rem;
+  line-height: 1.7;
+}
+.wrap { max-width: 44rem; margin: 0 auto; padding: 0 1.5rem; }
+
+.hero { position: relative; overflow: hidden; padding: 6rem 0 9rem; }
+.hero svg { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: auto; display: block; }
+.hero .wrap { position: relative; }
+h1 {
+  font-family: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+  font-weight: 800;
+  font-size: clamp(3rem, 12vw, 6.5rem);
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+  margin: 0 0 1.5rem;
+}
+.tagline {
+  font-size: clamp(1.15rem, 3vw, 1.45rem);
+  color: var(--muted);
+  max-width: 28rem;
+  margin: 0;
+}
+.tagline b { color: var(--ink); font-weight: 600; }
+
+main { background: var(--bg); padding: 1rem 0 4rem; }
+section { padding: 2.5rem 0; border-top: 1px solid var(--line); }
+section:first-child { border-top: 0; }
+h2 {
+  font-family: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+  font-weight: 500;
+  font-size: 1.5rem;
+  margin: 0 0 1rem;
+  letter-spacing: -0.01em;
+}
+p { margin: 0 0 1rem; max-width: 36rem; }
+.edu { border-left: 4px solid var(--marigold); padding: 0.25rem 0 0.25rem 1.25rem; }
+.edu strong { display: block; font-family: "Bricolage Grotesque", Arial, sans-serif; font-size: 1.25rem; font-weight: 500; }
+.edu span { color: var(--muted); }
+.social { display: flex; gap: 1rem; }
+.social a { display: grid; place-items: center; width: 3.5rem; height: 3.5rem; border: 1px solid var(--line); border-radius: 50%; background: var(--surface); }
+.social a:hover { border-color: var(--marigold); }
+.icon { width: 1.6rem; height: 1.6rem; background: currentColor; -webkit-mask: var(--i) center / contain no-repeat; mask: var(--i) center / contain no-repeat; }
+.mail { --i: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222%22%20stroke-linejoin%3D%22round%22%3E%3Crect%20x%3D%222%22%20y%3D%224%22%20width%3D%2220%22%20height%3D%2216%22%20rx%3D%222%22/%3E%3Cpath%20d%3D%22M3%206l9%207%209-7%22/%3E%3C/svg%3E"); }
+.insta { --i: url("data:image/svg+xml,%3Csvg%20role%3D%22img%22%20viewBox%3D%220%200%2024%2024%22%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%3E%3Ctitle%3EInstagram%3C/title%3E%3Cpath%20d%3D%22M12%200C8.74%200%208.333.015%207.053.072%205.775.132%204.905.333%204.14.63c-.789.306-1.459.717-2.126%201.384S.935%203.35.63%204.14C.333%204.905.131%205.775.072%207.053.012%208.333%200%208.74%200%2012s.015%203.667.072%204.947c.06%201.277.261%202.148.558%202.913.306.788.717%201.459%201.384%202.126.667.666%201.336%201.079%202.126%201.384.766.296%201.636.499%202.913.558C8.333%2023.988%208.74%2024%2012%2024s3.667-.015%204.947-.072c1.277-.06%202.148-.262%202.913-.558.788-.306%201.459-.718%202.126-1.384.666-.667%201.079-1.335%201.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.319%201.347%2020.651.935%2019.86.63c-.765-.297-1.636-.499-2.913-.558C15.667.012%2015.26%200%2012%200zm0%202.16c3.203%200%203.585.016%204.85.071%201.17.055%201.805.249%202.227.415.562.217.96.477%201.382.896.419.42.679.819.896%201.381.164.422.36%201.057.413%202.227.057%201.266.07%201.646.07%204.85s-.015%203.585-.074%204.85c-.061%201.17-.256%201.805-.421%202.227-.224.562-.479.96-.899%201.382-.419.419-.824.679-1.38.896-.42.164-1.065.36-2.235.413-1.274.057-1.649.07-4.859.07-3.211%200-3.586-.015-4.859-.074-1.171-.061-1.816-.256-2.236-.421-.569-.224-.96-.479-1.379-.899-.421-.419-.69-.824-.9-1.38-.165-.42-.359-1.065-.42-2.235-.045-1.26-.061-1.649-.061-4.844%200-3.196.016-3.586.061-4.861.061-1.17.255-1.814.42-2.234.21-.57.479-.96.9-1.381.419-.419.81-.689%201.379-.898.42-.166%201.051-.361%202.221-.421%201.275-.045%201.65-.06%204.859-.06l.045.03zm0%203.678c-3.405%200-6.162%202.76-6.162%206.162%200%203.405%202.76%206.162%206.162%206.162%203.405%200%206.162-2.76%206.162-6.162%200-3.405-2.76-6.162-6.162-6.162zM12%2016c-2.21%200-4-1.79-4-4s1.79-4%204-4%204%201.79%204%204-1.79%204-4%204zm7.846-10.405c0%20.795-.646%201.44-1.44%201.44-.795%200-1.44-.646-1.44-1.44%200-.794.646-1.439%201.44-1.439.793-.001%201.44.645%201.44%201.439z%22/%3E%3C/svg%3E"); }
+footer { padding: 2rem 0 3rem; color: var(--muted); font-size: 0.95rem; border-top: 1px solid var(--line); }
+a { color: var(--lake); }
+a:focus-visible { outline: 3px solid var(--marigold); outline-offset: 3px; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <svg viewBox="0 0 1200 220" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 220 L0 150 L110 120 L200 150 L330 70 L420 110 L520 30 L610 100 L700 60 L820 130 L930 90 L1040 140 L1130 110 L1200 130 L1200 220 Z" fill="var(--ridge)"/>
+    <path d="M0 220 L0 180 L160 160 L300 185 L460 150 L640 190 L800 160 L980 190 L1100 170 L1200 185 L1200 220 Z" fill="var(--lake)" opacity="0.85"/>
+  </svg>
+  <div class="wrap intro">
+    <div>
+      <h1>Biplop<br>Bijukchhe</h1>
+      <p class="tagline">Student at <b>Informatics College Pokhara</b>.</p>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <section>
+      <h2>About me</h2>
+      <p>I’m Biplop Bijukchhe. I study at Informatics College Pokhara, in the city under the Annapurna range.</p>
+      <p>This page is a short introduction. More will go here as I build it.</p>
+    </section>
+    <section>
+      <h2>Education</h2>
+      <div class="edu">
+        <strong>Informatics College Pokhara</strong>
+        <span>Pokhara, Nepal</span>
+      </div>
+    </section>
+    <section id="contact">
+      <h2>Contact me</h2>
+      <div class="social">
+        <a href="mailto:biplopbijukchhe@gmail.com" aria-label="Email Biplop" title="biplopbijukchhe@gmail.com"><span class="icon mail"></span></a>
+        <a href="https://www.instagram.com/biplopp.b/" target="_blank" rel="noopener" aria-label="Instagram @biplopp.b" title="@biplopp.b"><span class="icon insta"></span></a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Biplop Bijukchhe</div>
+</footer>
+</body>
+</html>
